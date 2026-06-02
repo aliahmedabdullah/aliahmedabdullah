@@ -27,7 +27,7 @@
 
   <p align="center">
 <a href="https://github.com/aliahmedabdullah">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=🌐%20AI%20Engineer;🎯%20Python%20Developer;💎%20Automationt%20Enthusias;🚀%20RAG%20LLM%20Specialistst;🕒%202+%2B%20Years%20of%20Code%20Journey;&font=Pacifico&center=true&width=650&height=120&color=58a6ff&vCenter=true&size=45%22">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=🌐%20AI%20Engineer;🎯%20Python%20Developer;💎%20Automationt%20Enthusias;🚀%20RAG%20LLM%20Specialistst;🕒%203+%2B%20Years%20of%20Code%20Journey;&font=Pacifico&center=true&width=650&height=120&color=58a6ff&vCenter=true&size=45%22">
   </a>
 </p>
 
